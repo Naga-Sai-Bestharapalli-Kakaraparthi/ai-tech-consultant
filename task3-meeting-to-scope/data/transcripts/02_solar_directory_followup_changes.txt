@@ -1,0 +1,18 @@
+Meeting Title: CleanEnergy Solar Directory — Follow-Up Scope Review
+Client: CleanEnergy Alliance (Jason Lee, VP Growth)
+Consultant: Alex Rivera (AI Tech Consultant)
+Date: 2026-12-11
+
+Alex: Hey Jason, thanks for reviewing the v1 Scope of Work. Before we lock everything in, you mentioned a few updates from your leadership team.
+
+Jason: Yes, three things came up yesterday. First, on the existing HubSpot CRM webhook we already scoped: our sales ops team changed the requirement. Instead of just sending a region tag on Gold member leads, it now needs to cover BOTH Silver and Gold leads and map 12 custom HubSpot deal properties including utility provider and roof type.
+
+Alex: Okay, that changes the spec and testing effort for the existing HubSpot integration task. What's the second item?
+
+Jason: A small addition: we forgot to ask for updating the welcome email template and configuring our SendGrid SMTP settings so onboarding emails come from hello@cleanenergy.org. Can we fold that into this project?
+
+Alex: Yes, configuring SMTP email settings and tweaking the welcome email template is a standard built-in setup we can add cleanly. And what's the third item?
+
+Jason: Our CEO asked if we can also include a branded iOS and Android React Native mobile app with push notifications for installers, PLUS a two-way real-time billing sync with our NetSuite ERP so invoices sync both ways. We still want those delivered if possible—can you tell us what sits outside our agreed scope?
+
+Alex: Both the React Native mobile app with push notifications and the two-way NetSuite ERP billing sync fall completely outside the agreed web directory scope. We will separate those clearly as out-of-scope extras with separate Change Order estimates so your team can decide whether to approve them as Phase 2.

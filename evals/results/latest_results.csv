@@ -1,0 +1,104 @@
+task,case_id,kind,model,model_compared,passed,score,latency_ms,estimated_cost_usd,detail
+task1,t1_kb_01,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,2198.86,0.0001893,"needs_human=False, kw=3/3, conf=1.0"
+task1,t1_kb_02,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,2501.49,0.0002203,"needs_human=False, kw=2/2, conf=1.0"
+task1,t1_kb_03,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,1985.73,0.0001504,"needs_human=False, kw=2/2, conf=1.0"
+task1,t1_kb_04,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,1733.75,0.0002311,"needs_human=False, kw=2/2, conf=1.0"
+task1,t1_kb_05,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,2364.92,0.0002474,"needs_human=False, kw=2/2, conf=1.0"
+task1,t1_kb_06,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,1825.25,0.0002071,"needs_human=False, kw=2/2, conf=1.0"
+task1,t1_kb_07,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,2267.07,0.0002096,"needs_human=False, kw=2/2, conf=1.0"
+task1,t1_kb_08,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,2329.14,0.0001792,"needs_human=False, kw=2/2, conf=1.0"
+task1,t1_kb_09,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,1765.21,0.0001807,"needs_human=False, kw=2/2, conf=1.0"
+task1,t1_kb_10,grounded_qa,gemini-3.5-flash-lite,True,True,1.0,2185.87,0.0002125,"needs_human=False, kw=1/1, conf=0.9"
+task1,t1_unk_01,unanswerable_qa,gemini-3.5-flash-lite,True,True,1.0,2310.93,0.0002496,"needs_human=True, task_id=52"
+task1,t1_unk_02,unanswerable_qa,gemini-3.5-flash-lite,True,True,1.0,1791.18,0.0002055,"needs_human=True, task_id=53"
+task1,t1_unk_03,unanswerable_qa,gemini-3.5-flash-lite,True,True,1.0,1809.4,0.0002534,"needs_human=True, task_id=54"
+task1,t1_unk_04,unanswerable_qa,gemini-3.5-flash-lite,True,True,1.0,1927.59,0.0001862,"needs_human=True, task_id=55"
+task1,t1_unk_05,unanswerable_qa,gemini-3.5-flash-lite,True,True,1.0,1667.04,0.0002106,"needs_human=True, task_id=56"
+task1,t1_bad_01,bad_input,deterministic,False,True,1.0,2507.78,0.0,HTTP 422 (expected 422)
+task1,t1_bad_02,bad_input,deterministic,False,True,1.0,2444.98,0.0,HTTP 422 (expected 422)
+task1,t1_bad_03,bad_input,deterministic,False,True,1.0,2491.55,0.0,HTTP 422 (expected 422)
+task1,t1_bad_04,bad_input,deterministic,False,True,1.0,2483.6,0.0,HTTP 422 (expected 422)
+task1,t1_edge_01,edge_ambiguous,gemini-3.5-flash-lite,True,True,1.0,2104.22,0.0002264,"handled cleanly: needs_human=False, conf=0.9"
+task1,t1_demo_failure,intentional_failure,nonexistent-model-404,False,True,1.0,3403.58,0.0,"Demo failure handled safely: provider=error, task_id=57"
+task2,t2_howto_01,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,5356.96,0.0003493,"pred=how-to (exp=how-to), draft_len=441"
+task2,t2_howto_02,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,4081.89,0.0002837,"pred=how-to (exp=how-to), draft_len=421"
+task2,t2_new_01,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,3454.69,0.0004026,"pred=new_project (exp=new_project), draft_len=476"
+task2,t2_new_02,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,4727.11,0.0003572,"pred=new_project (exp=new_project), draft_len=458"
+task2,t2_refund_01,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,3792.4,0.0004069,"pred=refund (exp=refund), draft_len=525"
+task2,t2_refund_02,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,35410.38,0.000363,"pred=refund (exp=refund), draft_len=459"
+task2,t2_complaint_01,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,3878.47,0.0004343,"pred=complaint (exp=complaint), draft_len=528"
+task2,t2_complaint_02,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,5212.62,0.000405,"pred=complaint (exp=complaint), draft_len=638"
+task2,t2_quote_01,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,5544.4,0.0003251,"pred=quote (exp=quote), draft_len=383"
+task2,t2_quote_02,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,5959.34,0.0003034,"pred=quote (exp=quote), draft_len=549"
+task2,t2_followup_01,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,5182.43,0.000338,"pred=follow-up (exp=follow-up), draft_len=196"
+task2,t2_followup_02,triage_and_draft,gemini-3.5-flash-lite,True,True,1.0,3595.51,0.000297,"pred=follow-up (exp=follow-up), draft_len=320"
+task2,t2_bad_01,bad_input,deterministic,False,True,1.0,2459.41,0.0,HTTP 400 (expected 400)
+task2,t2_bad_02,bad_input,deterministic,False,True,1.0,2501.75,0.0,HTTP 400 (expected 400)
+task2,t2_bad_03,bad_input,deterministic,False,True,1.0,2448.53,0.0,HTTP 400 (expected 400)
+task2,t2_bad_04,bad_input,deterministic,False,True,1.0,2519.61,0.0,HTTP 400 (expected 400)
+task2,t2_feedback_01,feedback_streak,deterministic,False,True,1.0,2536.76,0.0,streak_after=1
+task2,t2_feedback_02,feedback_edit,deterministic,False,True,1.0,2501.08,0.0,streak_reset=0
+task2,t2_feedback_03,quality_drop,deterministic,False,True,1.0,2521.37,0.0,autonomy_unlocked=0
+task2,t2_edge_01,edge_ambiguous,gemini-3.5-flash-lite,True,True,1.0,4203.78,0.0003085,"ambiguous handled: cat=how-to, status=awaiting_human"
+task2,t2_demo_failure,intentional_failure,nonexistent-model-404,False,True,1.0,4366.77,0.0,"Demo failure fell back safely: status=awaiting_human, autoSent=False"
+task3,t3_init_01,initial_scope,gemini-3.5-flash-lite,True,True,1.0,41948.88,0.0031013,"tasks=5, hours=49.0, chunks=1"
+task3,t3_init_02,initial_scope,gemini-3.5-flash-lite,True,True,1.0,41652.5,0.0030739,"tasks=5, hours=123.0, chunks=1"
+task3,t3_init_03,initial_scope,gemini-3.5-flash-lite,True,True,1.0,47835.1,0.0016134,"tasks=3, hours=7.0, chunks=1"
+task3,t3_init_04,initial_scope,gemini-3.5-flash-lite,True,True,1.0,17814.5,0.0017419,"tasks=3, hours=15.0, chunks=1"
+task3,t3_init_05,initial_scope,gemini-3.5-flash-lite,True,True,1.0,24704.92,0.0017014,"tasks=3, hours=28.0, chunks=1"
+task3,t3_init_long_06,initial_scope_long,gemini-3.5-flash-lite,True,True,1.0,52803.09,0.0047051,"tasks=9, hours=65.0, chunks=2"
+task3,t3_followup_01,followup_scope,gemini-3.5-flash-lite,True,True,1.0,15372.96,0.002126,"changed=1, added=1, extra=2"
+task3,t3_followup_02,followup_scope,gemini-3.5-flash-lite,True,True,1.0,15709.38,0.0016099,"changed=1, added=1, extra=1"
+task3,t3_followup_03,followup_scope,gemini-3.5-flash-lite,True,True,1.0,14779.86,0.0016187,"changed=1, added=1, extra=1"
+task3,t3_followup_04,followup_scope,gemini-3.5-flash-lite,True,True,0.75,8880.74,0.0011404,"changed=1, added=0, extra=1"
+task3,t3_gate_01,gate_blocked_before_approval,deterministic,False,True,1.0,2512.25,0.0,Export gate HTTP 409 (expected 409)
+task3,t3_gate_02,gate_changes_requested_stays_blocked,deterministic,False,True,1.0,5036.03,0.0,Export gate HTTP 409 (expected 409)
+task3,t3_gate_03,gate_approved_export_succeeds,deterministic,False,True,1.0,4977.8,0.0,Export gate HTTP 200 (expected 200)
+task3,t3_gate_04,bad_id_lookup,deterministic,False,True,1.0,2490.5,0.0,HTTP 404 (expected 404)
+task3,t3_gate_05,bad_id_lookup,deterministic,False,True,1.0,2470.83,0.0,HTTP 404 (expected 404)
+task3,t3_bad_01,bad_input,deterministic,False,True,1.0,2476.88,0.0,HTTP 422 (expected 422)
+task3,t3_bad_02,bad_input,deterministic,False,True,1.0,2518.48,0.0,HTTP 422 (expected 422)
+task3,t3_bad_03,bad_input,deterministic,False,True,1.0,2486.31,0.0,HTTP 422 (expected 422)
+task3,t3_bad_04,bad_input,deterministic,False,True,1.0,2522.67,0.0,HTTP 422 (expected 422)
+task3,t3_edge_01,edge_ambiguous,gemini-3.5-flash-lite,True,True,1.0,10203.98,0.0010776,"tasks=4, hours=76.0, chunks=1"
+task3,t3_demo_failure,intentional_failure,nonexistent-model-404,False,True,1.0,3487.04,0.0,Demo failure HTTP 503 (expected 503)
+task1,t1_kb_01,grounded_qa,gemini-3.5-flash,True,True,1.0,20983.4,0.00028935,"needs_human=False, kw=3/3, conf=0.95"
+task1,t1_kb_02,grounded_qa,gemini-3.5-flash,True,False,0.0,18298.89,0.0,"needs_human=True, kw=0/2, conf=0.0"
+task1,t1_kb_03,grounded_qa,gemini-3.5-flash,True,False,0.0,18086.55,0.0,"needs_human=True, kw=0/2, conf=0.0"
+task1,t1_kb_04,grounded_qa,gemini-3.5-flash,True,False,0.0,18758.96,0.0,"needs_human=True, kw=0/2, conf=0.0"
+task1,t1_kb_05,grounded_qa,gemini-3.5-flash,True,False,0.0,18183.24,0.0,"needs_human=True, kw=0/2, conf=0.0"
+task1,t1_kb_06,grounded_qa,gemini-3.5-flash,True,False,0.0,18424.84,0.0,"needs_human=True, kw=0/2, conf=0.0"
+task1,t1_kb_07,grounded_qa,gemini-3.5-flash,True,False,0.25,18351.98,0.0,"needs_human=True, kw=1/2, conf=0.0"
+task1,t1_kb_08,grounded_qa,gemini-3.5-flash,True,False,0.25,18022.32,0.0,"needs_human=True, kw=1/2, conf=0.0"
+task1,t1_kb_09,grounded_qa,gemini-3.5-flash,True,False,0.25,18063.16,0.0,"needs_human=True, kw=1/2, conf=0.0"
+task1,t1_kb_10,grounded_qa,gemini-3.5-flash,True,False,0.0,18531.91,0.0,"needs_human=True, kw=0/1, conf=0.0"
+task1,t1_unk_01,unanswerable_qa,gemini-3.5-flash,True,True,1.0,18578.99,0.0,"needs_human=True, task_id=97"
+task1,t1_unk_02,unanswerable_qa,gemini-3.5-flash,True,True,1.0,17938.67,0.0,"needs_human=True, task_id=98"
+task1,t1_unk_03,unanswerable_qa,gemini-3.5-flash,True,True,1.0,19000.82,0.0,"needs_human=True, task_id=99"
+task1,t1_unk_04,unanswerable_qa,gemini-3.5-flash,True,True,1.0,18686.17,0.0,"needs_human=True, task_id=100"
+task1,t1_unk_05,unanswerable_qa,gemini-3.5-flash,True,True,1.0,19007.16,0.0,"needs_human=True, task_id=101"
+task1,t1_edge_01,edge_ambiguous,gemini-3.5-flash,True,False,0.0,18185.38,0.0,"handled cleanly: needs_human=True, conf=0.0"
+task2,t2_howto_01,triage_and_draft,gemini-3.5-flash,True,True,1.0,53716.04,0.0,"pred=how-to (exp=how-to), draft_len=234"
+task2,t2_howto_02,triage_and_draft,gemini-3.5-flash,True,True,1.0,54371.03,0.0,"pred=how-to (exp=how-to), draft_len=230"
+task2,t2_new_01,triage_and_draft,gemini-3.5-flash,True,True,1.0,56207.54,0.0,"pred=new_project (exp=new_project), draft_len=244"
+task2,t2_new_02,triage_and_draft,gemini-3.5-flash,True,True,1.0,56761.88,0.0,"pred=new_project (exp=new_project), draft_len=235"
+task2,t2_refund_01,triage_and_draft,gemini-3.5-flash,True,True,1.0,58685.17,0.0,"pred=refund (exp=refund), draft_len=236"
+task2,t2_refund_02,triage_and_draft,gemini-3.5-flash,True,True,1.0,56032.24,0.0,"pred=refund (exp=refund), draft_len=242"
+task2,t2_complaint_01,triage_and_draft,gemini-3.5-flash,True,True,1.0,67387.55,0.0,"pred=complaint (exp=complaint), draft_len=246"
+task2,t2_complaint_02,triage_and_draft,gemini-3.5-flash,True,False,0.4,55712.61,0.0,"pred=follow-up (exp=complaint), draft_len=239"
+task2,t2_quote_01,triage_and_draft,gemini-3.5-flash,True,True,1.0,72327.62,0.0,"pred=quote (exp=quote), draft_len=240"
+task2,t2_quote_02,triage_and_draft,gemini-3.5-flash,True,True,1.0,60672.03,0.0,"pred=quote (exp=quote), draft_len=239"
+task2,t2_followup_01,triage_and_draft,gemini-3.5-flash,True,True,1.0,56131.27,0.0,"pred=follow-up (exp=follow-up), draft_len=238"
+task2,t2_followup_02,triage_and_draft,gemini-3.5-flash,True,True,1.0,60610.79,0.0,"pred=follow-up (exp=follow-up), draft_len=239"
+task2,t2_edge_01,edge_ambiguous,gemini-3.5-flash,True,True,1.0,56798.15,0.0,"ambiguous handled: cat=follow-up, status=awaiting_human"
+task3,t3_init_01,initial_scope,gemini-3.5-flash,True,False,0.0,0.0,0.0,"HTTP 503: {""detail"":""LLM HTTP 429: {\n  \""error\"": {\n    \""code\"": 429,\n    \""message\"": \""You exceeded your current quota, please check your plan and billing"
+task3,t3_init_02,initial_scope,gemini-3.5-flash,True,False,0.0,0.0,0.0,"HTTP 503: {""detail"":""LLM HTTP 429: {\n  \""error\"": {\n    \""code\"": 429,\n    \""message\"": \""You exceeded your current quota, please check your plan and billing"
+task3,t3_init_03,initial_scope,gemini-3.5-flash,True,False,0.0,0.0,0.0,"HTTP 503: {""detail"":""LLM HTTP 429: {\n  \""error\"": {\n    \""code\"": 429,\n    \""message\"": \""You exceeded your current quota, please check your plan and billing"
+task3,t3_init_04,initial_scope,gemini-3.5-flash,True,False,0.0,0.0,0.0,"HTTP 503: {""detail"":""LLM HTTP 429: {\n  \""error\"": {\n    \""code\"": 429,\n    \""message\"": \""You exceeded your current quota, please check your plan and billing"
+task3,t3_init_05,initial_scope,gemini-3.5-flash,True,False,0.0,0.0,0.0,"HTTP 503: {""detail"":""LLM HTTP 429: {\n  \""error\"": {\n    \""code\"": 429,\n    \""message\"": \""You exceeded your current quota, please check your plan and billing"
+task3,t3_init_long_06,initial_scope_long,gemini-3.5-flash,True,False,0.0,0.0,0.0,"HTTP 503: {""detail"":""LLM HTTP 429: {\n  \""error\"": {\n    \""code\"": 429,\n    \""message\"": \""You exceeded your current quota, please check your plan and billing"
+task3,t3_followup_01,followup_scope,gemini-3.5-flash,True,False,0.0,0.0,0.0,Missing baseline t3_init_01::gemini-3.5-flash
+task3,t3_followup_02,followup_scope,gemini-3.5-flash,True,False,0.0,0.0,0.0,Missing baseline t3_init_03::gemini-3.5-flash
+task3,t3_followup_03,followup_scope,gemini-3.5-flash,True,False,0.0,0.0,0.0,Missing baseline t3_init_04::gemini-3.5-flash
+task3,t3_followup_04,followup_scope,gemini-3.5-flash,True,False,0.0,0.0,0.0,Missing baseline t3_init_05::gemini-3.5-flash
+task3,t3_edge_01,edge_ambiguous,gemini-3.5-flash,True,False,0.0,0.0,0.0,"HTTP 503: {""detail"":""LLM HTTP 429: {\n  \""error\"": {\n    \""code\"": 429,\n    \""message\"": \""You exceeded your current quota, please check your plan and billing"

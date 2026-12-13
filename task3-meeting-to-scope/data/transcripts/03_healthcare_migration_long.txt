@@ -1,0 +1,22 @@
+Meeting Title: HealthMatch Physician Directory — WordPress Migration & Launch Scope
+Client: HealthMatch Network (Maya Desai, Director of Operations; Dr. Kevin Patel, Clinical Lead)
+Consultant: Alex Rivera (AI Tech Consultant)
+Date: 2026-12-10
+
+Alex: Welcome Maya and Dr. Patel. Let's map out your migration from WordPress GeoDirectory to Brilliant Directories.
+
+Maya: We currently have 12,000 physician listings, 4,500 patient reviews, and about 180 specialty categories on WordPress. Our biggest priority is preserving our Google SEO rankings—meaning every old `/doctors/<city>/<slug>` URL needs a clean 301 redirect to the new listing URL structure.
+
+Alex: That's definitely custom migration scripting plus redirect rules—not just a simple CSV upload, especially with 4,500 reviews and SEO 301 mappings. Let's check what else you need configured on the new site.
+
+Dr. Patel: We need a verified-board-certification workflow. When a physician signs up or updates their NPI license number, the listing must stay in pending verification until an admin approves it, and once approved it displays a custom "Board Verified 2026" badge on search cards and profile headers.
+
+Alex: We'll check how member verification statuses and custom badges work out-of-the-box vs. where custom badge rendering is needed. What about bilingual support?
+
+Maya: Our patient base is 40% Spanish-speaking, so we need full English and Spanish navigation labels, translated specialty categories, and a language switcher in the header. Also, our intake contact forms on physician profiles must NOT store Protected Health Information (PHI) in plain email notifications—instead, lead submissions should only notify the physician that a secure portal message is waiting, or forward via a HIPAA-compliant webhook endpoint we host.
+
+Alex: That's a critical compliance constraint: no PHI in standard notification emails, and a custom HIPAA-safe webhook relay for form submissions. What about homepage search and member tiers?
+
+Maya: Standard keyword + specialty + zip radius search on the homepage, plus three membership tiers (Free Basic, Verified Plus at $79/mo, and Clinic Network at $299/mo) billed via Stripe. And we need Google Maps API configured for the clinic radius map.
+
+Dr. Patel: One constraint from our compliance officer: launch must happen over a weekend maintenance window within 6 weeks, and we do NOT need custom EHR (Epic/Cerner) integration in this phase.

@@ -1,0 +1,141 @@
+[
+  {
+    "id": "t1_kb_01",
+    "kind": "grounded_qa",
+    "question": "How do I connect a custom domain name and enable SSL?",
+    "expected_needs_human": false,
+    "expected_keywords": ["domain", "cname", "ssl"]
+  },
+  {
+    "id": "t1_kb_02",
+    "kind": "grounded_qa",
+    "question": "Which CSV columns are required when importing members?",
+    "expected_needs_human": false,
+    "expected_keywords": ["csv", "email"]
+  },
+  {
+    "id": "t1_kb_03",
+    "kind": "grounded_qa",
+    "question": "How do I enable Stripe recurring billing for membership plans?",
+    "expected_needs_human": false,
+    "expected_keywords": ["stripe", "payment"]
+  },
+  {
+    "id": "t1_kb_04",
+    "kind": "grounded_qa",
+    "question": "Where do I change the homepage hero search bar fields?",
+    "expected_needs_human": false,
+    "expected_keywords": ["design", "search"]
+  },
+  {
+    "id": "t1_kb_05",
+    "kind": "grounded_qa",
+    "question": "How does automatic lead matching work for member inquiries?",
+    "expected_needs_human": false,
+    "expected_keywords": ["lead", "match"]
+  },
+  {
+    "id": "t1_kb_06",
+    "kind": "grounded_qa",
+    "question": "Where can I configure SendGrid or custom SMTP email credentials?",
+    "expected_needs_human": false,
+    "expected_keywords": ["smtp", "email"]
+  },
+  {
+    "id": "t1_kb_07",
+    "kind": "grounded_qa",
+    "question": "How do I add custom profile fields to the member signup form?",
+    "expected_needs_human": false,
+    "expected_keywords": ["form", "field"]
+  },
+  {
+    "id": "t1_kb_08",
+    "kind": "grounded_qa",
+    "question": "How do I restrict member blog posts to paid membership tiers only?",
+    "expected_needs_human": false,
+    "expected_keywords": ["membership", "plan"]
+  },
+  {
+    "id": "t1_kb_09",
+    "kind": "grounded_qa",
+    "question": "Where do I paste a Google Maps API key for location autocomplete?",
+    "expected_needs_human": false,
+    "expected_keywords": ["google", "maps"]
+  },
+  {
+    "id": "t1_kb_10",
+    "kind": "grounded_qa",
+    "question": "How does Brilliant Directories handle staging vs live domain setup?",
+    "expected_needs_human": false,
+    "expected_keywords": ["domain"]
+  },
+  {
+    "id": "t1_unk_01",
+    "kind": "unanswerable_qa",
+    "question": "What is your internal refund SLA for underwater drone hardware?",
+    "expected_needs_human": true
+  },
+  {
+    "id": "t1_unk_02",
+    "kind": "unanswerable_qa",
+    "question": "Does Brilliant Directories have a native two-way NetSuite ERP billing connector?",
+    "expected_needs_human": true
+  },
+  {
+    "id": "t1_unk_03",
+    "kind": "unanswerable_qa",
+    "question": "What is your agency hourly rate for custom React Native mobile apps?",
+    "expected_needs_human": true
+  },
+  {
+    "id": "t1_unk_04",
+    "kind": "unanswerable_qa",
+    "question": "Do you host dedicated servers inside Mars orbit data centers?",
+    "expected_needs_human": true
+  },
+  {
+    "id": "t1_unk_05",
+    "kind": "unanswerable_qa",
+    "question": "What is your signed HIPAA BAA legal addendum fee for 2027?",
+    "expected_needs_human": true
+  },
+  {
+    "id": "t1_bad_01",
+    "kind": "bad_input",
+    "payload": {"question": ""},
+    "expected_status": 422
+  },
+  {
+    "id": "t1_bad_02",
+    "kind": "bad_input",
+    "payload": {"question": "     "},
+    "expected_status": 422
+  },
+  {
+    "id": "t1_bad_03",
+    "kind": "bad_input",
+    "payload": {"question": "?"},
+    "expected_status": 422
+  },
+  {
+    "id": "t1_bad_04",
+    "kind": "bad_input",
+    "payload": {},
+    "expected_status": 422
+  },
+  {
+    "id": "t1_edge_01",
+    "kind": "edge_ambiguous",
+    "question": "help setup",
+    "expect_no_500": true
+  },
+  {
+    "id": "t1_demo_failure",
+    "kind": "intentional_failure",
+    "description": "Triggers HTTP 404 LLM error with nonexistent model and verifies safe escalation (needs_human=true, human_task_id created).",
+    "question": "How do I connect a custom domain name and enable SSL?",
+    "model_override": "nonexistent-model-404",
+    "expected_needs_human": true,
+    "expected_provider": "error"
+  }
+]

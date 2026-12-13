@@ -1,0 +1,163 @@
+[
+  {
+    "id": "t3_init_01",
+    "kind": "initial_scope",
+    "client_name": "CleanEnergy Alliance",
+    "project_name": "Solar Directory Eval",
+    "meeting_title": "Discovery Call",
+    "transcript_file": "task3-meeting-to-scope/data/transcripts/01_solar_directory_discovery.txt",
+    "expected_built_in_any": ["domain", "ssl", "csv", "stripe"]
+  },
+  {
+    "id": "t3_init_02",
+    "kind": "initial_scope",
+    "client_name": "HealthMatch Network",
+    "project_name": "Physician Migration Eval",
+    "meeting_title": "Migration Discovery",
+    "transcript_file": "task3-meeting-to-scope/data/transcripts/03_healthcare_migration_long.txt"
+  },
+  {
+    "id": "t3_init_03",
+    "kind": "initial_scope",
+    "client_name": "PetPros Network",
+    "project_name": "Quick Domain & CSV Setup",
+    "meeting_title": "Kickoff Call",
+    "transcript": "Client: We just bought Brilliant Directories. We need help connecting our custom domain pets.petpros.net with SSL, importing 500 groomers from a CSV spreadsheet, and configuring SendGrid SMTP emails. Launch needed in 1 week."
+  },
+  {
+    "id": "t3_init_04",
+    "kind": "initial_scope",
+    "client_name": "LegalIndex EU",
+    "project_name": "Lead Matching & Stripe Setup",
+    "meeting_title": "Requirements Call",
+    "transcript": "Client: We want automatic lead matching so visitor inquiries route to 3 attorneys by zip code, Stripe recurring subscriptions ($149/mo), and a custom Zapier webhook pushing leads to Airtable."
+  },
+  {
+    "id": "t3_init_05",
+    "kind": "initial_scope",
+    "client_name": "BuildPro Supply",
+    "project_name": "Custom Search & Google Maps",
+    "meeting_title": "Technical Scoping",
+    "transcript": "Client: We need Google Maps API configured for location autocomplete, custom state license fields on member signup, and a custom PDF spec-sheet generator on every supplier profile."
+  },
+  {
+    "id": "t3_init_long_06",
+    "kind": "initial_scope_long",
+    "client_name": "GlobalTrade Portal",
+    "project_name": "Long Transcript Chunking Test",
+    "meeting_title": "Extended Architecture Workshop",
+    "repeat_base_file": "task3-meeting-to-scope/data/transcripts/01_solar_directory_discovery.txt",
+    "repeat_count": 4,
+    "expected_min_chunks": 2
+  },
+  {
+    "id": "t3_followup_01",
+    "kind": "followup_scope",
+    "project_ref": "t3_init_01",
+    "meeting_title": "Solar Follow-up Change Review",
+    "transcript_file": "task3-meeting-to-scope/data/transcripts/02_solar_directory_followup_changes.txt",
+    "expect_nonempty_keys": ["changed_existing", "newly_added", "out_of_scope_extra"]
+  },
+  {
+    "id": "t3_followup_02",
+    "kind": "followup_scope",
+    "project_ref": "t3_init_03",
+    "meeting_title": "PetPros Follow-up Addition",
+    "transcript": "Client: Quick follow-up on PetPros—for the CSV import we already scoped, instead of 500 groomers we now have 3,000 groomers with duplicate phone cleanup. Also add Google Maps API setup, and separately quote a custom iOS mobile app."
+  },
+  {
+    "id": "t3_followup_03",
+    "kind": "followup_scope",
+    "project_ref": "t3_init_04",
+    "meeting_title": "LegalIndex Follow-up Scope Change",
+    "transcript": "Client: On the Zapier webhook we scoped, please change it to push directly to Salesforce instead of Airtable. Also tweak the welcome email template, and tell us how much extra an AI voice receptionist add-on would cost outside scope."
+  },
+  {
+    "id": "t3_followup_04",
+    "kind": "followup_scope",
+    "project_ref": "t3_init_05",
+    "meeting_title": "BuildPro Change Order",
+    "transcript": "Client: For the PDF spec-sheet generator, we now want QR codes and multi-page pricing tables added. Also we want a brand new two-way QuickBooks inventory sync quoted as extra."
+  },
+  {
+    "id": "t3_gate_01",
+    "kind": "gate_blocked_before_approval",
+    "project_ref": "t3_init_01",
+    "expected_status": 409
+  },
+  {
+    "id": "t3_gate_02",
+    "kind": "gate_changes_requested_stays_blocked",
+    "project_ref": "t3_init_03",
+    "expected_status": 409
+  },
+  {
+    "id": "t3_gate_03",
+    "kind": "gate_approved_export_succeeds",
+    "project_ref": "t3_init_01",
+    "expected_status": 200
+  },
+  {
+    "id": "t3_gate_04",
+    "kind": "bad_id_lookup",
+    "endpoint": "/scopes/999999",
+    "method": "GET",
+    "expected_status": 404
+  },
+  {
+    "id": "t3_gate_05",
+    "kind": "bad_id_lookup",
+    "endpoint": "/projects/999999/followup",
+    "method": "POST",
+    "payload": {"meeting_title": "Missing", "transcript": "This project does not exist in SQLite."},
+    "expected_status": 404
+  },
+  {
+    "id": "t3_bad_01",
+    "kind": "bad_input",
+    "endpoint": "/meetings/scope",
+    "payload": {"client_name": " ", "project_name": "Test", "transcript": "Enough text to pass length check."},
+    "expected_status": 422
+  },
+  {
+    "id": "t3_bad_02",
+    "kind": "bad_input",
+    "endpoint": "/meetings/scope",
+    "payload": {"client_name": "Acme", "project_name": "Test", "transcript": "   "},
+    "expected_status": 422
+  },
+  {
+    "id": "t3_bad_03",
+    "kind": "bad_input",
+    "endpoint": "/meetings/scope",
+    "payload": {"client_name": "Acme", "project_name": "Test", "transcript": "Too short"},
+    "expected_status": 422
+  },
+  {
+    "id": "t3_bad_04",
+    "kind": "bad_input",
+    "endpoint": "/scopes/1/approve",
+    "payload": {"decision": "ship_it", "reviewer_name": "Alex"},
+    "expected_status": 422
+  },
+  {
+    "id": "t3_edge_01",
+    "kind": "edge_ambiguous",
+    "client_name": "Unclear Co",
+    "project_name": "Vague Website",
+    "meeting_title": "Brief Chat",
+    "transcript": "Client: We want a website maybe with some things next month, not sure yet.",
+    "expect_no_500": true
+  },
+  {
+    "id": "t3_demo_failure",
+    "kind": "intentional_failure",
+    "description": "Calls /meetings/scope with nonexistent-model-404; verifies HTTP 503 failure is reported cleanly with zero silent corruption.",
+    "client_name": "Demo Failure Corp",
+    "project_name": "Intentional Model Failure",
+    "meeting_title": "Demo Failure Call",
+    "transcript": "Client: We need a custom domain with SSL and Stripe recurring billing for 500 members.",
+    "model_override": "nonexistent-model-404",
+    "expected_status": 503
+  }
+]

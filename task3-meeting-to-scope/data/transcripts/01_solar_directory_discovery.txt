@@ -1,0 +1,24 @@
+Meeting Title: CleanEnergy Solar Directory — Initial Discovery Call
+Client: CleanEnergy Alliance (Jason Lee, VP Growth)
+Consultant: Alex Rivera (AI Tech Consultant)
+Date: 2026-12-08
+
+Alex: Thanks for joining, Jason. Walk us through what you want to launch for the B2B solar contractor directory.
+
+Jason: Sure! We want a searchable directory of around 5,000 commercial solar installers across the US on Brilliant Directories. First, we need our custom domain directory.cleanenergy.org connected with SSL.
+
+Alex: That's a standard built-in platform setup. What about onboarding the 5,000 installers?
+
+Jason: We have all 5,000 companies in a clean CSV spreadsheet with company name, address, phone, and membership tier. We need them imported and mapped to two paid membership plans—Silver ($99/mo) and Gold ($249/mo)—using Stripe recurring billing.
+
+Alex: Got it. Built-in CSV member import and Stripe recurring billing cover most of that, though we'll configure the plan permissions and test checkout. Anything else around leads or search?
+
+Jason: Yes! Two things. First, visitors should search by zip code radius and filter by commercial vs. industrial solar specialty. Second, whenever a visitor submits a Quote Request lead on a Gold member's profile, we need a custom webhook integration that pushes the lead directly into our HubSpot CRM with a custom tag for the installer's region.
+
+Alex: Understood. Zip/location search is built-in, while the custom HubSpot CRM webhook with region tagging will be custom integration code. What about the Solar ROI Savings Calculator you mentioned by email?
+
+Jason: Good catch—we want an interactive custom Solar ROI Calculator widget on listing pages where facility managers enter monthly electric kWh and roof square footage and see estimated 10-year savings before submitting a lead.
+
+Alex: Any constraints or items we should explicitly exclude for Phase 1?
+
+Jason: Yes, we need Phase 1 live within 4 weeks, and we are NOT building a native iOS/Android mobile app or doing bilingual Spanish translation in Phase 1. Keep those out of scope for now.

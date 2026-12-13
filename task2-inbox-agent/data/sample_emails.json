@@ -1,0 +1,326 @@
+[
+  {
+    "sender_email": "alice.martin@localbizhub.com",
+    "sender_name": "Alice Martin",
+    "subject": "How do I connect a custom domain and SSL?",
+    "body": "Hi team, we just launched our Brilliant Directories site and want to point members.localbizhub.com to it. Where do we add the CNAME record and enable SSL?"
+  },
+  {
+    "sender_email": "brian.cho@medconnect.io",
+    "sender_name": "Brian Cho",
+    "subject": "CSV member import formatting question",
+    "body": "Hello, when uploading a CSV of 400 directory members, which column headers are required so the membership plan and email map properly?"
+  },
+  {
+    "sender_email": "carla.santos@archfind.org",
+    "sender_name": "Carla Santos",
+    "subject": "How to enable Stripe recurring billing for memberships",
+    "body": "Can you share the steps to switch our payment gateway from test mode to live Stripe recurring subscriptions?"
+  },
+  {
+    "sender_email": "david.kim@petpros.net",
+    "sender_name": "David Kim",
+    "subject": "Editing the homepage hero search bar fields",
+    "body": "Where in the Design Settings can I change the homepage search widget from keyword + location to category dropdown only?"
+  },
+  {
+    "sender_email": "elena.rossi@legalindex.eu",
+    "sender_name": "Elena Rossi",
+    "subject": "Setting up automatic lead matching emails",
+    "body": "How do we configure auto-matching so new visitor inquiries are sent automatically to up to 3 verified listings in that zip code?"
+  },
+  {
+    "sender_email": "frank.obrien@tradeboard.co",
+    "sender_name": "Frank O'Brien",
+    "subject": "Adding custom profile fields to member signup",
+    "body": "We need to capture a state license number during registration. How do we add a custom field to the member form?"
+  },
+  {
+    "sender_email": "grace.lin@wellnessdir.com",
+    "sender_name": "Grace Lin",
+    "subject": "Where do I configure SMTP email sending?",
+    "body": "Our welcome emails are landing in spam. Where do we enter our SendGrid SMTP credentials in the admin panel?"
+  },
+  {
+    "sender_email": "henry.patel@vendorlink.us",
+    "sender_name": "Henry Patel",
+    "subject": "How to restrict blog posts to paid tiers only",
+    "body": "Can you tell me which Membership Feature permission controls whether free users can view member articles?"
+  },
+  {
+    "sender_email": "irene.novak@tutorfind.org",
+    "sender_name": "Irene Novak",
+    "subject": "Google Maps API key setup for location search",
+    "body": "Our location autocomplete stopped showing suggestions. Where do we paste the updated Google Maps API key and which APIs need to be enabled?"
+  },
+  {
+    "sender_email": "jason.lee@cleanenergy.org",
+    "sender_name": "Jason Lee",
+    "subject": "New project: B2B solar contractor directory build",
+    "body": "We want to hire your team to build a 5,000-listing solar installer directory with custom lead pricing, zip radius search, and HubSpot sync. Can we schedule a kickoff call?"
+  },
+  {
+    "sender_email": "karen.white@finadvisors.com",
+    "sender_name": "Karen White",
+    "subject": "Looking to migrate 12,000 listings from WordPress",
+    "body": "We currently run a slow WordPress GeoDirectory site and want to migrate all listings, reviews, and URL redirects onto a new platform next month."
+  },
+  {
+    "sender_email": "liam.foster@artguild.co.uk",
+    "sender_name": "Liam Foster",
+    "subject": "New directory project with custom member badges",
+    "body": "We are launching a UK artisan marketplace and need a full setup: homepage redesign, custom verified-maker badges, and Stripe Connect payouts."
+  },
+  {
+    "sender_email": "maya.desai@healthmatch.io",
+    "sender_name": "Maya Desai",
+    "subject": "Building a multi-language physician directory",
+    "body": "Our organization needs an English and Spanish directory with HIPAA-friendly contact forms and custom specialty filters. Is this something your consultants build?"
+  },
+  {
+    "sender_email": "nathan.brooks@buildpro.net",
+    "sender_name": "Nathan Brooks",
+    "subject": "Custom API integration for ERP member sync",
+    "body": "We want to start a project that syncs active members nightly between our internal Salesforce CRM and our directory database via webhooks."
+  },
+  {
+    "sender_email": "olivia.grant@vetnetwork.com",
+    "sender_name": "Olivia Grant",
+    "subject": "Launch package for regional veterinary directory",
+    "body": "We bought a license last week and want your team to handle the entire launch setup, branding, category taxonomy, and initial 1,000-clinic import."
+  },
+  {
+    "sender_email": "paul.hernandez@eventpro.biz",
+    "sender_name": "Paul Hernandez",
+    "subject": "New project: vendor marketplace with event calendar",
+    "body": "We're planning a regional wedding vendor portal with featured listing upsells and paid event submissions. What does your onboarding process look like?"
+  },
+  {
+    "sender_email": "quinn.taylor@civicdata.org",
+    "sender_name": "Quinn Taylor",
+    "subject": "Nonprofit community resource directory build",
+    "body": "Our nonprofit wants to build a searchable statewide food and housing aid directory with volunteer intake forms and mobile-friendly maps."
+  },
+  {
+    "sender_email": "rachel.adams@franchisehub.co",
+    "sender_name": "Rachel Adams",
+    "subject": "Starting a franchise directory & lead portal",
+    "body": "We are launching a new franchise discovery portal and need custom comparison tables, territory pages, and CRM webhook forwarding."
+  },
+  {
+    "sender_email": "sam.miller@acmeconsult.com",
+    "sender_name": "Sam Miller",
+    "subject": "Requesting refund for duplicate annual charge",
+    "body": "Hi, my card was billed twice for our annual support retainer (#INV-4412 and #INV-4413). Please refund the duplicate $499 charge."
+  },
+  {
+    "sender_email": "tina.nguyen@shopcraft.co",
+    "sender_name": "Tina Nguyen",
+    "subject": "Cancel add-on and refund unused month",
+    "body": "We purchased the VIP Migration add-on yesterday by mistake before deciding not to migrate. Can we cancel and get a full refund?"
+  },
+  {
+    "sender_email": "umar.khan@autozoneguide.net",
+    "sender_name": "Umar Khan",
+    "subject": "Refund request within 14-day guarantee",
+    "body": "We signed up 6 days ago but our board paused the project until Q3. We would like to request a refund under your onboarding policy."
+  },
+  {
+    "sender_email": "vera.olsen@nordicstays.eu",
+    "sender_name": "Vera Olsen",
+    "subject": "Charged after cancelling subscription",
+    "body": "I cancelled my monthly maintenance plan on the 2nd, yet I received a receipt for $199 today. Please reverse this charge immediately."
+  },
+  {
+    "sender_email": "walter.reed@lawlist.org",
+    "sender_name": "Walter Reed",
+    "subject": "Partial refund for cancelled custom widget work",
+    "body": "Since we removed the mobile app export from our scope last week, please confirm when the unused deposit portion will be refunded."
+  },
+  {
+    "sender_email": "xena.perez@fitclubdir.com",
+    "sender_name": "Xena Perez",
+    "subject": "Overcharged on invoice #8821",
+    "body": "Our agreed quote was $750 for the SEO audit, but invoice #8821 charged $950. Please refund the $200 difference."
+  },
+  {
+    "sender_email": "yusuf.ali@halalguide.co",
+    "sender_name": "Yusuf Ali",
+    "subject": "Requesting refund for broken plugin bundle",
+    "body": "The bulk-import add-on we bought is incompatible with our legacy database setup and we haven't used it. How do we process a refund?"
+  },
+  {
+    "sender_email": "zoe.bennett@craftmarket.io",
+    "sender_name": "Zoe Bennett",
+    "subject": "Credit card dispute / refund inquiry",
+    "body": "Before I contact my bank, I wanted to give you a chance to refund the unauthorized $299 renewal from last Friday."
+  },
+  {
+    "sender_email": "aaron.clark@homeinsp.us",
+    "sender_name": "Aaron Clark",
+    "subject": "Hardware/setup fee refund SLA question",
+    "body": "We returned the kiosk tablet kit last Tuesday under RMA #901. When will the $350 refund hit our account?"
+  },
+  {
+    "sender_email": "bella.wright@spaexplorer.com",
+    "sender_name": "Bella Wright",
+    "subject": "Search results page completely broken after update",
+    "body": "This is unacceptable—since yesterday's widget update, every category search throws a 500 error and our paid members are furious!"
+  },
+  {
+    "sender_email": "carlos.vega@repairhub.mx",
+    "sender_name": "Carlos Vega",
+    "subject": "Third time asking about slow page load speeds",
+    "body": "I've emailed twice over the last 10 days and our directory still takes 9 seconds to load. Nobody has followed up with a real fix."
+  },
+  {
+    "sender_email": "diana.scott@tutorplus.co.uk",
+    "sender_name": "Diana Scott",
+    "subject": "Disappointed with CSV import losing phone numbers",
+    "body": "Your team ran our member import and stripped leading zeros from every UK phone number. We need this fixed urgently."
+  },
+  {
+    "sender_email": "ethan.hall@chefnetwork.org",
+    "sender_name": "Ethan Hall",
+    "subject": "Complaint: lead notifications not delivering",
+    "body": "Our paying advertisers received zero lead emails all week because of a misconfigured SPF record. We are losing subscribers over this."
+  },
+  {
+    "sender_email": "fiona.kelly@ecobuild.ie",
+    "sender_name": "Fiona Kelly",
+    "subject": "Poor communication on our custom design milestone",
+    "body": "We were promised mockups on Monday and it's Thursday with zero update. Please escalate this to a project manager."
+  },
+  {
+    "sender_email": "george.king@autoindex.ca",
+    "sender_name": "George King",
+    "subject": "Billing portal glitch locked out valid members",
+    "body": "Several annual members got suspended even though their Stripe payments cleared. This is causing major complaints on our end."
+  },
+  {
+    "sender_email": "hannah.bell@weddingspot.au",
+    "sender_name": "Hannah Bell",
+    "subject": "Mobile menu overlaps logo on iOS Safari",
+    "body": "After the CSS tweak your contractor pushed, our mobile navigation bar covers the header logo and users can't click Search."
+  },
+  {
+    "sender_email": "ivan.petrov@techbrokers.eu",
+    "sender_name": "Ivan Petrov",
+    "subject": "Unresolved 404 errors after URL migration",
+    "body": "Hundreds of our highest-ranking Google URLs are returning 404s since launch. Your redirect script missed all sub-category pages."
+  },
+  {
+    "sender_email": "julia.moore@carefinder.us",
+    "sender_name": "Julia Moore",
+    "subject": "Urgent complaint: admin login broken for staff",
+    "body": "None of our three staff accounts can log into the backend dashboard this morning; we keep getting an invalid token error."
+  },
+  {
+    "sender_email": "kevin.turner@bizindex.co",
+    "sender_name": "Kevin Turner",
+    "subject": "Quote request: custom Zapier & Slack lead alerts",
+    "body": "How much would you charge to build a webhook integration that pushes every paid lead submission into our Slack channel and Google Sheet?"
+  },
+  {
+    "sender_email": "laura.evans@dentistdir.com",
+    "sender_name": "Laura Evans",
+    "subject": "Estimate for redesigning homepage and member profile template",
+    "body": "Could you send a price quote and timeline for modernizing our homepage hero, category grid, and member profile cards?"
+  },
+  {
+    "sender_email": "marcus.allen@logisticspro.io",
+    "sender_name": "Marcus Allen",
+    "subject": "Pricing for monthly maintenance and SEO retainer",
+    "body": "What are your monthly retainer tiers for ongoing technical support, widget tweaks, and Core Web Vitals optimization?"
+  },
+  {
+    "sender_email": "nina.chen@designguild.net",
+    "sender_name": "Nina Chen",
+    "subject": "Cost to migrate 3,500 listings from Airtable",
+    "body": "We have 3,500 records and 8,000 images in Airtable. Can you quote a one-time clean migration and category mapping?"
+  },
+  {
+    "sender_email": "oscar.ward@agrimarket.org",
+    "sender_name": "Oscar Ward",
+    "subject": "Quote for custom map clustering and zip filter",
+    "body": "We want clustered map pins on search results plus a distance slider (5/15/50 miles). Roughly how many hours and dollars would that be?"
+  },
+  {
+    "sender_email": "paula.diaz@musicteachers.es",
+    "sender_name": "Paula Diaz",
+    "subject": "Ballpark pricing for bilingual Spanish/English setup",
+    "body": "Could you give us an estimate for configuring bilingual text labels and separate SEO landing pages for Spain and Latin America?"
+  },
+  {
+    "sender_email": "quentin.ross@proinspect.ca",
+    "sender_name": "Quentin Ross",
+    "subject": "Quote for SSO login with Memberstack",
+    "body": "We want existing Memberstack users to sign in seamlessly without creating a second password. What would that integration cost?"
+  },
+  {
+    "sender_email": "rosa.silva@realtyhub.br",
+    "sender_name": "Rosa Silva",
+    "subject": "How much for custom PDF brochure export on listings?",
+    "body": "Our real estate agents want a 'Download PDF Flyer' button on every listing page. Can you send a fixed-price quote?"
+  },
+  {
+    "sender_email": "steve.parker@medequip.co.uk",
+    "sender_name": "Steve Parker",
+    "subject": "Enterprise SLA & dedicated support quote",
+    "body": "Before we sign for 2027, can you quote an annual enterprise support package with a 4-hour response SLA?"
+  },
+  {
+    "sender_email": "tara.jenkins@greenhomes.us",
+    "sender_name": "Tara Jenkins",
+    "subject": "Following up on Tuesday's scoping proposal",
+    "body": "Hi, just checking in on the revised Statement of Work you mentioned after our discovery call on Tuesday—did you get a chance to send it?"
+  },
+  {
+    "sender_email": "ulrich.meier@alpineguides.ch",
+    "sender_name": "Ulrich Meier",
+    "subject": "Re: DNS propagation check for our staging domain",
+    "body": "Following up on yesterday's email—we updated the A record as instructed. Can you confirm if SSL is now active on staging?"
+  },
+  {
+    "sender_email": "vanessa.cruz@foodtrucks.co",
+    "sender_name": "Vanessa Cruz",
+    "subject": "Status update on our Stripe webhook ticket?",
+    "body": "Hi team, wanted to follow up on ticket #3190 regarding invoice webhooks. Have your developers deployed the patch yet?"
+  },
+  {
+    "sender_email": "william.stone@craftbeer.org",
+    "sender_name": "William Stone",
+    "subject": "Follow-up: next steps after receiving your quote",
+    "body": "We reviewed your $2,400 redesign estimate and our partners approved it. What is the link to pay the 50% kickoff deposit?"
+  },
+  {
+    "sender_email": "xiomara.lopez@latinobiz.net",
+    "sender_name": "Xiomara Lopez",
+    "subject": "Checking in on category taxonomy spreadsheet",
+    "body": "Just following up—I shared our Google Sheet with 120 sub-categories last Friday. Ready whenever you are to import them."
+  },
+  {
+    "sender_email": "yannick.dubois@vinoguide.fr",
+    "sender_name": "Yannick Dubois",
+    "subject": "Follow-up on our Q1 kickoff call availability",
+    "body": "Hi, did Thursday 10am EST work for your lead architect? Looking forward to confirming the calendar invite."
+  },
+  {
+    "sender_email": "zelda.morris@seniorcare.us",
+    "sender_name": "Zelda Morris",
+    "subject": "Re: Feedback on staging homepage mockup",
+    "body": "Following up on the mockup review—we love the color palette and just want the phone button moved above the fold."
+  },
+  {
+    "sender_email": "adam.cooper@sportscamps.io",
+    "sender_name": "Adam Cooper",
+    "subject": "Any update on the Google Maps billing alert fix?",
+    "body": "Checking back on the API key restriction change from earlier this week—have the quota warnings cleared?"
+  },
+  {
+    "sender_email": "brooke.hayes@artstudios.co",
+    "sender_name": "Brooke Hayes",
+    "subject": "Follow-up on phase 2 change request estimate",
+    "body": "Hi! After our follow-up meeting yesterday, could you send over the updated hours for adding the custom review filter?"
+  }
+]

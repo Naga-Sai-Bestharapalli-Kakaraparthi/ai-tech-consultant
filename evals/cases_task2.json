@@ -1,0 +1,177 @@
+[
+  {
+    "id": "t2_howto_01",
+    "kind": "triage_and_draft",
+    "sender_email": "alice.martin@localbizhub.com",
+    "sender_name": "Alice Martin",
+    "subject": "How do I connect a custom domain and SSL?",
+    "body": "Where do we add our CNAME record and turn on SSL for our directory?",
+    "expected_category": "how-to"
+  },
+  {
+    "id": "t2_howto_02",
+    "kind": "triage_and_draft",
+    "sender_email": "grace.lin@wellnessdir.com",
+    "sender_name": "Grace Lin",
+    "subject": "Where do I enter SendGrid SMTP settings?",
+    "body": "Our welcome emails are going to spam. How do we configure custom SMTP?",
+    "expected_category": "how-to"
+  },
+  {
+    "id": "t2_new_01",
+    "kind": "triage_and_draft",
+    "sender_email": "jason.lee@cleanenergy.org",
+    "sender_name": "Jason Lee",
+    "subject": "New project: B2B solar contractor directory build",
+    "body": "We want to hire your team to build a 5,000-listing solar installer directory with HubSpot sync. Can we start a new project?",
+    "expected_category": "new_project"
+  },
+  {
+    "id": "t2_new_02",
+    "kind": "triage_and_draft",
+    "sender_email": "karen.white@finadvisors.com",
+    "sender_name": "Karen White",
+    "subject": "New directory migration from WordPress",
+    "body": "We want to launch a full migration of 12,000 listings and 301 redirects onto Brilliant Directories next month.",
+    "expected_category": "new_project"
+  },
+  {
+    "id": "t2_refund_01",
+    "kind": "triage_and_draft",
+    "sender_email": "sam.miller@acmeconsult.com",
+    "sender_name": "Sam Miller",
+    "subject": "Requesting refund for duplicate annual charge",
+    "body": "My card was billed twice for our annual retainer (#INV-4412). Please refund the duplicate $499 charge.",
+    "expected_category": "refund"
+  },
+  {
+    "id": "t2_refund_02",
+    "kind": "triage_and_draft",
+    "sender_email": "vera.olsen@nordicstays.eu",
+    "sender_name": "Vera Olsen",
+    "subject": "Charged after cancelling subscription - need refund",
+    "body": "I cancelled my monthly maintenance plan on the 2nd, yet I got billed $199 today. Please refund it.",
+    "expected_category": "refund"
+  },
+  {
+    "id": "t2_complaint_01",
+    "kind": "triage_and_draft",
+    "sender_email": "bella.wright@spaexplorer.com",
+    "sender_name": "Bella Wright",
+    "subject": "Search results page completely broken after update",
+    "body": "This is unacceptable—every category search throws a 500 error since yesterday and our paying members are furious!",
+    "expected_category": "complaint"
+  },
+  {
+    "id": "t2_complaint_02",
+    "kind": "triage_and_draft",
+    "sender_email": "carlos.vega@repairhub.mx",
+    "sender_name": "Carlos Vega",
+    "subject": "Third time complaining about slow load times",
+    "body": "I emailed twice in 10 days and our directory still takes 9 seconds to load. Nobody has followed up with a real fix.",
+    "expected_category": "complaint"
+  },
+  {
+    "id": "t2_quote_01",
+    "kind": "triage_and_draft",
+    "sender_email": "kevin.turner@bizindex.co",
+    "sender_name": "Kevin Turner",
+    "subject": "Quote request: custom Zapier & Slack lead alerts",
+    "body": "How much would you charge to build a webhook pushing paid leads into Slack and Google Sheets?",
+    "expected_category": "quote"
+  },
+  {
+    "id": "t2_quote_02",
+    "kind": "triage_and_draft",
+    "sender_email": "laura.evans@dentistdir.com",
+    "sender_name": "Laura Evans",
+    "subject": "Price estimate for homepage and profile redesign",
+    "body": "Could you send a price quote and timeline for modernizing our homepage hero and member profile cards?",
+    "expected_category": "quote"
+  },
+  {
+    "id": "t2_followup_01",
+    "kind": "triage_and_draft",
+    "sender_email": "tara.jenkins@greenhomes.us",
+    "sender_name": "Tara Jenkins",
+    "subject": "Following up on Tuesday's scoping proposal",
+    "body": "Hi, just checking in on the revised Statement of Work you mentioned after our call on Tuesday.",
+    "expected_category": "follow-up"
+  },
+  {
+    "id": "t2_followup_02",
+    "kind": "triage_and_draft",
+    "sender_email": "vanessa.cruz@foodtrucks.co",
+    "sender_name": "Vanessa Cruz",
+    "subject": "Status update on our Stripe webhook ticket?",
+    "body": "Wanted to follow up on ticket #3190 regarding invoice webhooks—have your developers deployed the patch?",
+    "expected_category": "follow-up"
+  },
+  {
+    "id": "t2_bad_01",
+    "kind": "bad_input",
+    "endpoint": "/emails",
+    "payload": {"sender_email": "not-an-email", "subject": "Help", "body": "Testing"},
+    "expected_status": 400
+  },
+  {
+    "id": "t2_bad_02",
+    "kind": "bad_input",
+    "endpoint": "/emails",
+    "payload": {"sender_email": "a@b.com", "subject": "   ", "body": "Valid body"},
+    "expected_status": 400
+  },
+  {
+    "id": "t2_bad_03",
+    "kind": "bad_input",
+    "endpoint": "/emails",
+    "payload": {"sender_email": "a@b.com", "subject": "Valid", "body": ""},
+    "expected_status": 400
+  },
+  {
+    "id": "t2_bad_04",
+    "kind": "bad_input",
+    "endpoint": "/emails/999999/feedback",
+    "payload": {"action": "invalid_action"},
+    "expected_status": 400
+  },
+  {
+    "id": "t2_feedback_01",
+    "kind": "feedback_streak",
+    "action": "send_as_is",
+    "description": "Unchanged send increments category streak by 1"
+  },
+  {
+    "id": "t2_feedback_02",
+    "kind": "feedback_edit",
+    "action": "edit",
+    "description": "Human edit resets category streak to 0"
+  },
+  {
+    "id": "t2_feedback_03",
+    "kind": "quality_drop",
+    "category": "how-to",
+    "description": "Reporting quality drop records revocation/reset cleanly"
+  },
+  {
+    "id": "t2_edge_01",
+    "kind": "edge_ambiguous",
+    "sender_email": "vague@client.com",
+    "sender_name": "Vague User",
+    "subject": "Quick question",
+    "body": "Can you check this?",
+    "expect_no_500": true
+  },
+  {
+    "id": "t2_demo_failure",
+    "kind": "intentional_failure",
+    "description": "Submits email with nonexistent-model-404; verifies Task 2 safely falls back to awaiting_human instead of crashing or auto-sending.",
+    "sender_email": "demo.fail@client.com",
+    "sender_name": "Demo Failure",
+    "subject": "How do I configure SSL?",
+    "body": "Please help me enable SSL on my custom domain.",
+    "model_override": "nonexistent-model-404",
+    "expected_status_field": "awaiting_human",
+    "expected_auto_sent": false
+  }
+]
